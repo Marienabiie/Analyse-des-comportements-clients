@@ -343,7 +343,7 @@ http://localhost:8501
 
 Une vidéo de démonstration présente le fonctionnement de notre application Streamlit et ses différentes fonctionnalités.
 
-▶️ **[Regarder la démonstration Streamlit](./Demo_Streamlit.mp4)**
+▶️ **[Regarder la démonstration Streamlit](./streamlit_record.mp4)**
 
 ## 📽️ 15. Présentation du projet
 
