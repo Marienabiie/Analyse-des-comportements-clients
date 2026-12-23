@@ -300,7 +300,7 @@ Customer_Segmentation/
 ### 1. Cloner le repository
 
 ```bash
-git clone https://github.com/Marienabiie/Analyse-des-comportements-clients
+git clone https://github.com/Marienabiie/Analyse-des-comportements-clients.git
 ```
 
 ```bash
