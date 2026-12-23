@@ -347,13 +347,13 @@ http://localhost:8501
 
 Une vidéo de démonstration présente le fonctionnement de notre application Streamlit et ses différentes fonctionnalités.
 
-[▶️ Voir la démonstration de l'application](./streamlit_record.mp4)
+[▶️ Voir la démonstration Streamlit](./Projet_Python_CustomerSegmentation/streamlit_record.mp4)
 
 ## 📽️ 15. Présentation du projet
 
 La présentation PowerPoint utilisée lors de notre soutenance est disponible ci-dessous.
 
-[📥 Télécharger la présentation PowerPoint](./Presentation_Customer_Segmentation.pptx)
+[📥 Télécharger la présentation PowerPoint](./Projet_Python_CustomerSegmentation/Presentation_Customer_Segmentation.pptx)
 
 ## ⚠️ 16. Limites et perspectives
 
