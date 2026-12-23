@@ -284,8 +284,7 @@ Customer_Segmentation/
 ├── app.py
 │
 ├── Presentation_Customer_Segmentation.pptx
-├── Demo_Streamlit.mp4
-├── requirements.txt
+├── streamlit_record.mp4
 └── README.md
 ```
 
