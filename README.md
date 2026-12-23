@@ -269,15 +269,19 @@ L'application propose quatre sections principales :
 ```text
 Customer_Segmentation/
 │
-├── app.py
+├── .venv/
 │
 ├── data/
-│   └── Online_Retail.xlsx
+│   ├── cleaning_funnel.csv
+│   ├── Online_Retail.xlsx
+│   └── rfm_clean.csv
 │
 ├── notebooks/
 │   └── customer_segmentation.ipynb
 │
-├── results/
+└── results/
+│
+├── app.py
 │
 ├── Presentation_Customer_Segmentation.pptx
 ├── Demo_Streamlit.mp4
