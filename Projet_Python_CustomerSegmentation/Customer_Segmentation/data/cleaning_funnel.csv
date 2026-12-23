@@ -1,0 +1,6 @@
+Étape,Lignes
+1. Données brutes,541909
+2. Sans doublons,536641
+3. CustomerID valide,401604
+4. Hors annulations ('C'),392732
+5. Quantité & Prix > 0,392692
