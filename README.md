@@ -353,7 +353,7 @@ Une vidéo de démonstration présente le fonctionnement de notre application St
 
 La présentation PowerPoint utilisée lors de notre soutenance est disponible ci-dessous.
 
-📎 **[Consulter la présentation PowerPoint](./Analyse des comportements clients – Segmentation K-Means (1).pptx)**
+📎 **[Consulter la présentation PowerPoint](./Analyse%20des%20comportements%20clients%20%E2%80%93%20Segmentation%20K-Means%20%281%29.pptx)**
 
 ## ⚠️ 16. Limites et perspectives
 
