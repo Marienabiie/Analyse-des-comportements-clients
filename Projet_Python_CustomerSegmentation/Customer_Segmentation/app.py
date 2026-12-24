@@ -448,9 +448,8 @@ elif page == "4. Explorateur de Segments":
         mime="text/csv"
     )
 
-# =========================================================
 # PAGE 5 : PLAN D'ACTION MARKETING
-# =========================================================
+
 elif page == "5. Plan d'Action Marketing":
     st.title("💡 Recommandations Stratégiques & CRM")
     st.write("Activation marketing ciblée selon la valeur et le cycle de vie de chaque segment.")
